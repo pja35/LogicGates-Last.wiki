@@ -12,7 +12,7 @@ Si vous avez déjà installé la jdk passez à l'étape suivante.
 On peut récupérer l'installateur à cette adresse:   
 https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html  
    
-Il faut choisir une des cases ayat cette entete "Java SE Development Kit " mais ne finissant pas par "Demos and Samples Downloads" il suffit d'accepter de télécharger en fonction de sa version du système d'exploitation et l'installer.
+Il faut choisir une des cases ayant cette entête "Java SE Development Kit " mais ne finissant pas par "Demos and Samples Downloads" il suffit d'accepter de télécharger en fonction de sa version du système d'exploitation et l'installer.
 ## Installation SDK
 Si vous avez déjà installé la sdk passez à l'étape suivante.   
 On peut récupérer l'installateur à cette adresse:      
