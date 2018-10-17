@@ -31,6 +31,6 @@ Si cela ne fonctionne pas il va ouvrir l'explorateur de fichier, il faudra alors
 *  Pour le SDK il faudra chercher l'endroit ou vous avez installer la SDK et indiquer ce dossier Android\sdk.
 *  Pour le JDK le dossier à spécifier est de cette forme Java\jdk1.8.0_181.   
 
-##Compilation pour Android
+##  Compilation pour Android
 Pour compiler il suffit d'aller dans File->Build Settings->Android cochez "Export Project" et cliquer sur Build.   
 Cela va générer un .apk que vous pourrez lancer sur un smartphone Android après l'avoir transféré dessus.
