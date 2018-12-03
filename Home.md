@@ -1,13 +1,7 @@
 # Bienvenue sur le projet LogicGate
 
-C'est un projet qui a pour but d'initier les enfants aux portes logique simple de manière ludique.
-Ce projet est développer sur le moteur de jeu Unity3D. 
-
-# Auteurs
-* Devaux Cédric
-* Topalian Jeremy
-* Sefer William
-* Clain Jordan
+C'est un projet qui a pour but d'initier les enfants aux portes logiques de manière ludique.
+Ce projet est développé sur le moteur de jeu Unity3D. 
 
 ## Installer le jeu
 Pour installer le jeu il suffit de télécharger:
@@ -16,3 +10,9 @@ Pour installer le jeu il suffit de télécharger:
 
 ## Editer le jeu
 Pour pouvoir modifier le jeu avec Unity il faut télécharger le dossier LogicGateDev et ouvrir celui-ci comme un nouveau projet Unity.
+
+# Auteurs
+* Devaux Cédric
+* Topalian Jeremy
+* Sefer William
+* Clain Jordan
