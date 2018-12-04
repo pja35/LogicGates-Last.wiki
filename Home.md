@@ -91,6 +91,9 @@ Notes:
 * DevPlaced: pour repérer les objets placées par les utilisateur. Si vous assignez ce tag à un objet vous devez le faire impléementer DevObjInit.
 * Pop-up: pour repérer les pop-up d'information.
 
+### Les préfabs:
+Les préfabs à utiliser dans l'éditeur sont dans le dossier préfab. Ceux disponibles dans le dossier ressources ne doivent pas être déplacés car ils sont chargés en jeu via une fonction prenant leur emplacement.
+
 # Pour les bugs et choses à faire consulter la section Issues de gitHub.
 
 
