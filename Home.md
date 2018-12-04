@@ -75,6 +75,7 @@ Code couleur:
 | AdminGate | Les portes placées par les développeurs. Doivent avoir le tag DevPlaced. On peut les personnaliser en changeant les valeurs du script AdminScript qui leurs sont attachées depuis l'éditeur. Pour changer leur type et I/O: donner un GameObject possédant un comportement à Comp(Trouvable dans OurScript/Porte/Comportement)  et changer la valeur de Nb_outputs et Nb_inputs. La variable symbole défini ce qui sera écris sur la porte. Pour choisir les connections initiales: changer la taille de ListToConnecte puis leur donner un GameObject comme pour le Switch on peut choisir l'input auquel se connecter via la liste Connections IO. La porté généré automatique ses I/O à la création du jeu.|
 | Parameters | Utilisé pour charger, sauvegarder et acceder aux paramètres. Celui-ci possède un script l’empêchant d'étre detruire entre les scènes. Il est crée dans le menu principal. |
 | Speaker | Comme Parameters mais chargé de jouer les sons du jeu et la musique principale. |
+| Emplacement porte | Non présent ur le dessins. Doit être utilisé avec un grille ayant un InitialState à faux car il fonctionne en rajoutant une grille libre à la grille. |
 
 Notes: 
 * Les connections initiales ne seront pas déconnectables par les joueurs.
