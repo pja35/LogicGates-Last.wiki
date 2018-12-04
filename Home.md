@@ -94,6 +94,10 @@ Notes:
 ### Les préfabs:
 Les préfabs à utiliser dans l'éditeur sont dans le dossier préfab. Ceux disponibles dans le dossier ressources ne doivent pas être déplacés car ils sont chargés en jeu via une fonction prenant leur emplacement.
 
+### Rajouter un niveau:
+La nouvelle scène devra impérativement comme nom: NiveauxX avec X le numéro du niveau voulu. Le plus simple pour en refaire un est de copier un existant puis de modifier le nombre de switch et lampes, rajouter des adminGate et éditer leurs caractéristiques ansin que celles de la toolbox.
+Aprés avoir crée le niveau la variable nbLevels du script pramètre doit être augmenté pour permettre au menu des niveaux de l'afficher.
+
 # Pour les bugs et choses à faire consulter la section Issues de gitHub.
 
 
