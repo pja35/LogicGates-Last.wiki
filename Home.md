@@ -91,6 +91,8 @@ Notes:
 * DevPlaced: pour repérer les objets placées par les utilisateur. Si vous assignez ce tag à un objet vous devez le faire impléementer DevObjInit.
 * Pop-up: pour repérer les pop-up d'information.
 
+# Pour les bugs et choses à faire consulter la section Issues de gitHub.
+
 
 # Auteurs
 * Devaux Cédric
