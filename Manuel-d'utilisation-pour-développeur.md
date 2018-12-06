@@ -1,4 +1,3 @@
-## Manuel d'utilisation pour un développeur:
 
 ### Écrans du jeu:
 #### Options:
