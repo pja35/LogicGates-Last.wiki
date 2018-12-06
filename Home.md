@@ -13,8 +13,8 @@ Pour pouvoir modifier le jeu avec Unity il faut télécharger le dossier LogicGa
 
 
 
-# Pour les bugs et choses à faire consulter la section Issues de gitHub.
-
+## Pour les bugs et améliorations à faire 
+Consulter la section Issues de gitHub.
 
 # Auteurs
 * Devaux Cédric
