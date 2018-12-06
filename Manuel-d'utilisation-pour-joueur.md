@@ -1,4 +1,4 @@
-## Manuel d'utilisation pour un joueur:
+
 ### Menu principal:
 Permet d’accéder aux options, crédits, mode bac à sable et mode campagne. Le bouton unlocker sert à verrouiller et déverrouiller des niveaux de jeu.
 Le bouton quitter permet de fermer le jeu.
