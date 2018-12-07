@@ -15,7 +15,7 @@ On ne touche pas au tourbillon de billets.
 
 #### Écrans de jeu et bac à sable
 
-IMAGE DE NIVEAU
+![](https://github.com/jC2862/LogicGate3/blob/master/.wikiExplication1.png)
 
 Code couleur:
 * Rouge: Le jeu bug sans cela
