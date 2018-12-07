@@ -34,4 +34,4 @@ Si cela ne fonctionne pas il va ouvrir l'explorateur de fichier, il faudra alors
 
 ##  Compilation pour Android
 Pour compiler il suffit d'aller dans File->Build Settings->Android cochez "Export Project" et cliquer sur Build.   
-Cela va générer un .apk que vous pourrez lancer sur un smartphone Android après l'avoir transféré dessus.
+Cela va générer un .apk que vous pourrez lancer sur un smartphone Android après l'avoir transféré dessus. (Pensez juste à cliquer sur Switch platform après avoir cliqué sur Android et à télécharger le patch qui apparait quand vous cliquez dessus pour la 1er fois.)
