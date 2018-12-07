@@ -24,7 +24,7 @@ Code couleur:
 
 | Numéro de l'objet | Description |
 | ------------- | ------------- |
-| A  | Générés automatiquement par Unity. La caméra doit être en mode orthographic avec une taille de 100 et le canevas en mode screen-space --caméra. |
+| A  | Normalement générés automatiquement par Unity à la création d'une nouvelle scène (sinon on peut les creer comme des objets unity de base). La caméra doit être en mode orthographic avec une taille de 100 et le canevas en mode screen-space --caméra. |
 | Pop-up  | Peut être désactivé pour ne rien afficher à l'utilisateur on peut aussi changer son texte.|
 | QuitButton | Charge la scène du menu principal.|
 | OptionButton | Charge la scène des options en la superposant à la scène actuelle.|
