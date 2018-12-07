@@ -14,6 +14,7 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
    
 Il faut choisir une des cases ayant cette entête "Java SE Development Kit " mais ne finissant pas par "Demos and Samples Downloads" il suffit d'accepter de télécharger en fonction de sa version du système d'exploitation et l'installer.
 ## Installation SDK
+Attention: installer seulement SDK semble crasher, la solution est donc d'installer android studio puis de le supprimer.
 Si vous avez déjà installé la sdk passez à l'étape suivante.   
 On peut récupérer l'installateur à cette adresse:      
 https://developer.android.com/studio 
