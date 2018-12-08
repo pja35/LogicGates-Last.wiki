@@ -45,6 +45,10 @@ Notes:
 * Les connections initiales ne seront pas déconnectables par les joueurs.
 * Tous les objets ayant le comportement d'un Switch, lampe ou porte initiales doivent avoir le tag DevPlaced et implémenter l'interface DevObjInit.
 
+### Précision sur les interfaces:
+* DevObjInit utilisé pour instancier les objets ayant le tag DevPlaced qui sont les objets utilisés pour créer les niveaux
+* Notifiable permet d'actualiser la valeur des fils, portes et I/O à chaque changement et non pas à chaque update ce qui est beaucoup trop consommateur.
+
 ### Précision sur les tag:
 * Parameters: pour les objets se comportant comme le préfab parameters.
 * Speaker: comme le précédent mais avec speaker.
