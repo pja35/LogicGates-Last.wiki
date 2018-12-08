@@ -2,7 +2,8 @@
 ### Écrans du jeu:
 #### Options:
 Un bouton non activé pour changer est présent pour la scène. Il pourra être activé pour permettre à l'utilisateur de changer la couleur des fils ou portes.
-#### Unlocker vous permet de verrouiller ou déverrouiller des niveaux à volonté. Il ne devra pas être accessible à l'utilisateur dans la version finale.
+#### Unlocker:
+Unlcoker vous permet de verrouiller ou déverrouiller des niveaux à volonté. Il ne devra pas être accessible à l'utilisateur dans la version finale.
 
 #### Bac à sable:
 Permet de tester le bon fonctionnement du jeu et se comporte comme une écran de jeu normal sauf que allumer les lampes ne fait pas passer au niveau suivant.
