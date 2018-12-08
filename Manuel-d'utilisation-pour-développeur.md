@@ -26,7 +26,7 @@ Code couleur:
 | Numéro de l'objet | Description |
 | ------------- | ------------- |
 | A  | Normalement générés automatiquement par Unity à la création d'une nouvelle scène (sinon on peut les creer comme des objets unity de base). La caméra doit être en mode orthographic avec une taille de 100 et le canevas en mode screen-space --caméra. |
-| Pop-up  | Peut être désactivé pour ne rien afficher à l'utilisateur on peut aussi changer son texte.|
+| Pop-up  | Peut être désactivé pour ne rien afficher à l'utilisateur on peut aussi changer son texte.( Pour le moment il réparait à chaque réinitialisation du réseau.)|
 | QuitButton | Charge la scène du menu principal.|
 | OptionButton | Charge la scène des options en la superposant à la scène actuelle.|
 | Bin | Pour détruire les portes, peut être remplacé par n'importe quel objet appelé Bin |
