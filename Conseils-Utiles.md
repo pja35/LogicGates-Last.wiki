@@ -1,0 +1,2 @@
+# Collab Unity
+Au lieu d'utiliser git les plus simple est de se servir du Collab Unity qui est un équivalent mais intégré au logiciel. Le nombre de places sans payer étant limité à 3 le plus simple si vous êtes plus est de partager un compte à plusieurs.
