@@ -1,2 +1,2 @@
 # Collab Unity
-Au lieu d'utiliser Git le plus simple est de se servir du Collab Unity qui est un équivalent mais intégré au logiciel. Le nombre de places sans payer étant limitées à 3 le plus simple si vous êtes plus est de partager un compte à plusieurs.
+Au lieu d'utiliser Git comme gestionnaire de versions il est plus simple de se servir du Collab Unity qui est similaire mais a l'avantage d'être intégré au logiciel. Le nombre de places sans payer étant limitées à 3 pour contourner cette limitation il est possible de partager un compte à plusieurs.
