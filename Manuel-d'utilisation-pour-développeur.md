@@ -52,7 +52,7 @@ Notes:
 * OurScripts Dossier où sont rangés tout les script C#
   * Dragging La ou sont rangés les script permettant le Drag&Drop
   * Grid Script lié à la génération et configuration de la grille
-  * Parameters 
+  * Parameters Contient les scripts contenant tous les paramètres allant être sauvegardé à la fermeture du jeu
   * Porte Contient tous les scripts de génération et d'utilisation d'une porte logique ainsi que leurs comportements
   * Toolbox Contient tous les scripts ayant un rapport avec la toolbox
   * Util Contient les scripts uilitaire contenant des méthode statique
