@@ -46,6 +46,21 @@ Notes:
 * Les connections initiales ne seront pas déconnectables par les joueurs.
 * Tous les objets ayant le comportement d'un Switch, lampe ou porte initiales doivent avoir le tag DevPlaced et implémenter l'interface DevObjInit.
 
+### Précision sur les dossiers
+
+* Materials: dossier où sont ranger tous les materiaux utilisables par les objets
+* OurScripts Dossier où sont rangés tout les script C#
+  * Dragging La ou sont rangés les script permettant le Drag&Drop
+  * Grid Script lié à la génération et configuration de la grille
+  * Parameters 
+  * Porte Contient tous les scripts de génération et d'utilisation d'une porte logique ainsi que leurs comportements
+  * Toolbox Contient tous les scripts ayant un rapport avec la toolbox
+  * Util Contient les scripts uilitaire contenant des méthode statique
+* Prefab La où sont placé tout les préfabs qui ne seront pas à charger lors de l'execution du jeu
+* Resources emplacement de tout les fichiers allant être chargé pendant l'execution du jeu comme un son ou un préfab
+* Scenes Emplacement de tout les niveaux disponibles
+* Textures Toutes les texture étant utilisé en jeu
+
 ### Précision sur les interfaces:
 * DevObjInit utilisé pour instancier les objets ayant le tag DevPlaced qui sont les objets utilisés pour créer les niveaux
 * Notifiable permet d'actualiser la valeur des fils, portes et I/O à chaque changement et non pas à chaque update ce qui est beaucoup trop consommateur.
