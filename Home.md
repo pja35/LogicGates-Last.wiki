@@ -9,7 +9,7 @@ Pour installer le jeu il suffit de télécharger:
 * Pour PC: Il faut télécharger le fichier contenu dans le dossier LogicGatePC il contient un exécutable qu'il suffit de lancer pour démarrer le jeu. (Version non vraiment réalisée un portage sera nécsessaire.)
 
 ## Éditer le jeu
-Pour pouvoir modifier le jeu avec Unity il faut télécharger le dossier LogicGateDev et ouvrir celui-ci comme un nouveau projet Unity.
+Pour pouvoir modifier le jeu avec Unity il faut télécharger le dossier UnityProject et ouvrir celui-ci comme un nouveau projet Unity.
 
 
 
