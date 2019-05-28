@@ -12,7 +12,7 @@ Permet de tester le bon fonctionnement du jeu et se comporte comme une écran de
 On peut régler les nombre de lignes et de colonnes ainsi que le décalage du menu dans l'écran. Pour modifier cela il faut changer les valeurs du script Levels Grid attaché au canvas de la scène MenuNiveau depuis l'éditeur Unity. On devra sans doute le modifier pour le portage sur PC.
 
 #### Crédits:
-On ne touche pas au tourbillon de billets.
+Affiche le nom des personnes ayant participé à la réalisation de ce projet agrémenté d'un tourbillon de billets.
 
 #### Écrans de jeu et bac à sable
 
