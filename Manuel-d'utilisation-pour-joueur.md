@@ -14,7 +14,7 @@ Le bouton quitter permet de fermer le jeu.
 On peut régler le volume des sons du jeu, changer la couleur des portes, sélectionner le nombre d'interrupteurs et de lampes dans le bac à sable et activer ou désactiver les vibrations et les tutoriels.
 
 ### Mode bac à sable et écrans de jeu:
-<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/menu.png" width="250" height="500" /><img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/menu.png" width="250" height="500" /><img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/menu.png" width="250" height="500" />
+<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/niveau0.png" width="250" height="500" /><img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/bas.png" width="250" height="500" />
 
 Pour placer une porte touchez dans la barre en bas de l'écran et déplacez là jusqu’à l’endroit souhaité en maintenant votre doigt appuyé puis relâchez là.
 Pour détruire une porte déplacer là hors de la grille jusqu'à voir l’icône de la croix rouge sur la porte.
@@ -26,5 +26,6 @@ Pour changer la valeur d'un interrupteur cliquez dessus.
 Les lampes doivent être reliés à un porte mais ne peuvent pas se connecter directement à un interrupteur. Le but est d'arriver à allumer la lampe en plaçant des portes ou si elles sont déjà placés trouver les bons interrupteurs à allumer.
 
 ### Sélecteur de niveau.
-<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/menu.png" width="250" height="500" />
+<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/levelselect.png" width="250" height="500" />
+
 Pour lancer un niveau cliquez sur le bouton correspondant. Les niveaux en gris ne sont pas encore déverrouillées.
