@@ -16,7 +16,7 @@ Affiche le nom des personnes ayant participé à la réalisation de ce projet ag
 
 #### Écrans de jeu et bac à sable
 
-![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/wikiExplication1.png)
+![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/niveau3.png)
 
 Code couleur:
 * Rouge: Le jeu bug sans cela
