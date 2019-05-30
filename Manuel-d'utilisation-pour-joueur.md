@@ -9,9 +9,9 @@ Permet d’accéder aux options, crédits, mode bac à sable et mode campagne. L
 Le bouton quitter permet de fermer le jeu.
 
 ### Options:
-<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/menu.png" width="250" height="500" />
+<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/option.png" width="250" height="500" />
 
-On peut régler le volume des sons du jeu, changer la couleur des portes, sélectionner le nombre d'interrupteurs et de lampes dans le bac à sable et activer ou désactiver les vibrations et les tutoriels.
+On peut régler le volume des sons du jeu, changer la couleur des portes, sélectionner le nombre d'interrupteurs et de lampes dans le bac à sable et activer ou désactiver les vibrations et les tutoriels. Si on lance le menu des options en cours de partie on peut également recommencer le niveau.
 
 ### Mode bac à sable et écrans de jeu:
 <img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/niveau0.png" width="250" height="500" /><img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/bas.png" width="250" height="500" />
