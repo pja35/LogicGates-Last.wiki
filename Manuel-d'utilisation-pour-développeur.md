@@ -14,7 +14,7 @@ On peut régler les nombre de lignes et de colonnes ainsi que le décalage du me
 #### Crédits:
 Affiche le nom des personnes ayant participé à la réalisation de ce projet agrémenté d'un tourbillon de billets.
 
-#### Écrans de jeu et bac à sable
+#### Écrans de jeu
 
 ![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/niveau3.png)
 
