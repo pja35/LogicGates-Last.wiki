@@ -3,10 +3,12 @@
 Le but est de placer des portes sur l'écran du jeu puis de les relier pour allumer une lampe. Pour cela on peut placer plusieurs portes via du drag & drop et les relier entre elles mais aussi avec les lampes à allumer et aux interrupteurs. Le joueur va rencontrer différent types de niveau au cours de l'aventure. Les premiers niveaux demandent juste de placer une porte depuis la toolbox et de la connecter à l'interrupteur puis à la lampe. Ensuite dans les niveaux suivants les portes seront fixées à la grille et ne pourront plus être déplacés par le joueur (on les reconnaît à l'effet électrique) seul les interrupteurs seront cliquables pour réussir le niveau. Et enfin il y a les niveaux avec une porte mystère (symbole ? sur la porte) le joueur doit trouver le bon type de porte dans la toolbox à placer dans l'emplacement de porte pour allumer la lampe. Certains niveaux ne pourront être réussi que grâce à un type de porte en particulier et sans changer l’état des interrupteurs.  
 
 ### Menu principal:
+![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/menu.png)
 Permet d’accéder aux options, crédits, mode bac à sable et mode campagne. Le bouton unlocker sert à verrouiller et déverrouiller des niveaux de jeu.
 Le bouton quitter permet de fermer le jeu.
 
 ### Options:
+![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/options.png)
 On peut régler le volume des sons du jeu, changer la couleur des portes, sélectionner le nombre d'interrupteurs et de lampes dans le bac à sable et activer ou désactiver les vibrations et les tutoriels.
 
 ### Mode bac à sable et écrans de jeu:
