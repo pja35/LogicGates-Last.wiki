@@ -26,6 +26,6 @@ Pour changer la valeur d'un interrupteur cliquez dessus.
 Les lampes doivent être reliés à un porte mais ne peuvent pas se connecter directement à un interrupteur. Le but est d'arriver à allumer la lampe en plaçant des portes ou si elles sont déjà placés trouver les bons interrupteurs à allumer.
 
 ### Sélecteur de niveau.
-<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/levelselect.png" width="250" height="500" />
+<img src="https://github.com/jC2862/LogicGate3/blob/master/Screenshot/levels.png" width="250" height="500" />
 
 Pour lancer un niveau cliquez sur le bouton correspondant. Les niveaux en gris ne sont pas encore déverrouillées.
