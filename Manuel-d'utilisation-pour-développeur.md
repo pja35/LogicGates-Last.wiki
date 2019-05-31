@@ -50,18 +50,18 @@ Notes:
 
 ### Précision sur les dossiers
 
-* Materials: dossier où sont ranger tous les materiaux utilisables par les objets
+* Materials: Dossier où sont rangés tous les materiaux utilisables par les objets
 * OurScripts: Dossier où sont rangés tout les script C#
-  * Dragging: La ou sont rangés les script permettant le Drag&Drop
-  * Grid: Script lié à la génération et configuration de la grille
+  * Dragging: Dossier où sont rangés les script permettant le Drag&Drop
+  * Grid: Contient les scripts liés à la génération et configuration de la grille
   * Parameters: Contient les scripts contenant tous les paramètres allant être sauvegardé à la fermeture du jeu
   * Porte: Contient tous les scripts de génération et d'utilisation d'une porte logique ainsi que leurs comportements
   * Toolbox: Contient tous les scripts ayant un rapport avec la toolbox
   * Util: Contient les scripts uilitaire contenant des méthode statique
 * Prefab: La où sont placé tout les préfabs qui ne seront pas à charger lors de l'execution du jeu
-* Resources: emplacement de tout les fichiers allant être chargé pendant l'execution du jeu comme un son ou un préfab
-* Scenes: Emplacement de tout les niveaux disponibles
-* Textures: Toutes les texture étant utilisé en jeu
+* Resources: emplacement de tout les fichiers chargés pendant l’exécution du jeu comme un son ou un préfab
+* Scenes: Emplacement de tout les niveaux disponibles ainsi que le mode Bac à Sable et les fenêtres des menus
+* Textures: Toutes les textures utilisées en jeu
 
 ### Précision sur les interfaces:
 * DevObjInit utilisé pour instancier les objets ayant le tag DevPlaced qui sont les objets utilisés pour créer les niveaux
@@ -81,4 +81,4 @@ Les préfabs à utiliser dans l'éditeur sont dans le dossier préfab. Ceux disp
 
 ### Rajouter un niveau:
 La nouvelle scène devra impérativement comme nom: NiveauxX avec X le numéro du niveau voulu. Le plus simple pour en refaire un est de copier un existant puis de modifier le nombre de switch et lampes, rajouter des adminGate et éditer leurs caractéristiques ainsi que celles de la toolbox.
-Après avoir crée le niveau la variable nbLevels du script paramètre doit être augmenté pour permettre au menu des niveaux de l'afficher.
+Après avoir créer le niveau la variable nbLevels du script paramètre doit être augmenté pour permettre au menu des niveaux de l'afficher. Chaque nouvelle scène doit être ajoutée dans les options de build d'Unity pour pouvoir ensuite être chargée en jeu.
