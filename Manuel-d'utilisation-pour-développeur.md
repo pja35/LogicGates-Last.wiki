@@ -52,6 +52,9 @@ Notes:
 
 * Materials: Dossier où sont rangés tous les materiaux utilisables par les objets
 * OurScripts: Dossier où sont rangés tout les script C#
+  * Anchors: Dossier où sont rangés les scripts liés aux ancres 
+  * Buttons: Dossier où sont rangés les scripts contenant les méthodes appelées lors de l'interaction avec les boutons
+  * Destroyer: Dossier où sont rangés les script de destruction d'objet et de non destruction pour les paramètres et le speaker
   * Dragging: Dossier où sont rangés les script permettant le Drag&Drop
   * Grid: Contient les scripts liés à la génération et configuration de la grille
   * Parameters: Contient les scripts contenant tous les paramètres allant être sauvegardé à la fermeture du jeu
@@ -79,7 +82,11 @@ Notes:
 * Pop-up: pour repérer les pop-up d'information.
 
 ### Les préfabs:
-Les préfabs à utiliser dans l'éditeur sont dans le dossier préfab. Ceux disponibles dans le dossier ressources ne doivent pas être déplacés car ils sont chargés en jeu via une fonction prenant leur emplacement.
+Les préfabs à utiliser dans l'éditeur sont dans le dossier Prefabs. Ceux disponibles dans le dossier ressources ne doivent pas être déplacés car ils sont chargés en jeu via une fonction prenant leur emplacement. 
+
+### Les animations:
+Les animations utilisées en jeu sont également dans le dossier Prefabs. Money est l'animation du tourbillon de billets des credits. TutoRing est l'animation de la roue qui tourne autour d'un objet pour indiquer son importance lors des tutoriels. Des prefabs ont des animations contenue au sein de l'objet. CursedSwitch possède l’animation Ring qui indique par son cercle de couleur sombre tournoyant de manière trouble que cet interrupteur ne peut pas être pressé.
+
 
 ### Rajouter un niveau:
 La nouvelle scène devra impérativement comme nom: NiveauxX avec X le numéro du niveau voulu. Le plus simple pour en refaire un est de copier un existant puis de modifier le nombre de switch et lampes, rajouter des adminGate et éditer leurs caractéristiques ainsi que celles de la toolbox.
