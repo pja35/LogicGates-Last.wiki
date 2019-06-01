@@ -91,3 +91,11 @@ Les animations utilisées en jeu sont également dans le dossier Prefabs. Money 
 ### Rajouter un niveau:
 La nouvelle scène devra impérativement comme nom: NiveauxX avec X le numéro du niveau voulu. Le plus simple pour en refaire un est de copier un existant puis de modifier le nombre de switch et lampes, rajouter des adminGate et éditer leurs caractéristiques ainsi que celles de la toolbox.
 Après avoir créer le niveau la variable nbLevels du script paramètre doit être augmenté pour permettre au menu des niveaux de l'afficher. Chaque nouvelle scène doit être ajoutée dans les options de build d'Unity pour pouvoir ensuite être chargée en jeu.
+
+### Redimensionnement des I/O:
+Sur la précédente version du projet on partait de la gauche, du haut ou du bas de la porte en fonction des Entrées/Sorties et on calculait à partir de leur nombre nombre l'espace à créer entre chaque IO.
+Désormais sur la version la plus récente on calcule à l'aide du nombre d'ancre pour placer symétriquement les Entrées/Sorties au centre de la porte afin d'obtenir un coté esthétique.
+Le calcul prend en compte de manière automatique la taille de la porte, la parité du nombre d'IO et l'espace entre chaque ancre pour assurer le meilleur placement.
+
+### Traçage des câbles:
+De manière algorithmique, le traçage de câble va chercher, ancre après ancre, à s'approcher de son objectif en partant de l'ancre de départ donné. Il va privilégier effectuer une montée plutôt que des déplacements latéraux et va faire des compromis en cas de restriction de déplacement lorsqu'une ancre qu'il veut traverser est déjà prise.
