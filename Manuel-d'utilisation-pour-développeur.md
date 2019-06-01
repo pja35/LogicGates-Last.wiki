@@ -41,7 +41,7 @@ Code couleur:
 | Parameters | Utilisé pour charger, sauvegarder et acceder aux paramètres. Celui-ci possède un script l’empêchant d’être detruit entre les scènes. Il est créé dans le menu principal. |
 | Speaker | Comme Parameters mais chargé de jouer les sons du jeu et la musique principale. |
 | Emplacement porte | Non présent sur le dessins. Doit être utilisé avec un grille ayant un InitialState à faux car il fonctionne en rajoutant une grille libre à la grille. Permet en jeu d'avoir une porte avec un comportement defini par le joueur en glissant une porte de la toolbox sur l'emplacement.|
-| Entrée/Sorties| Non présentes sur le schéma. Doivent avoir le tag Input ou Output. Sont générées automatiquement par les portes. |
+| Entrées/Sorties| Non présentes sur le schéma. Doivent avoir le tag Input ou Output. Sont générées automatiquement par les portes. |
 
 
 Notes: 
