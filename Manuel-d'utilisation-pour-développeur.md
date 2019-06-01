@@ -1,7 +1,7 @@
 
 ### Écrans du jeu:
 #### Options:
-On peut dans cet écran changer le volume du jeu, activer les tutoriaux et les vibrations. Il est possible également de changer la couleur des portes et la taille du Bac à sable.
+On peut dans cet écran changer le volume du jeu, activer les tutoriels et les vibrations. Il est possible également de changer la couleur des portes et la taille du Bac à sable.
 #### Unlocker:
 Unlocker vous permet de verrouiller ou déverrouiller des niveaux à volonté. Il ne devra pas être accessible à l'utilisateur dans la version finale.
 
@@ -85,7 +85,7 @@ Notes:
 Les préfabs à utiliser dans l'éditeur sont dans le dossier Prefabs. Ceux disponibles dans le dossier ressources ne doivent pas être déplacés car ils sont chargés en jeu via une fonction prenant leur emplacement. 
 
 ### Les animations:
-Les animations utilisées en jeu sont également dans le dossier Prefabs. Money est l'animation du tourbillon de billets des credits. TutoRing est l'animation de la roue qui tourne autour d'un objet pour indiquer son importance lors des tutoriels. Des prefabs ont des animations contenue au sein de l'objet. CursedSwitch possède l’animation Ring qui indique par son cercle de couleur sombre tournoyant de manière trouble que cet interrupteur ne peut pas être pressé.
+Les animations utilisées en jeu sont également dans le dossier Prefabs. Money est l'animation du tourbillon de billets des credits. TutoRing est l'animation de la roue bleue qui tourne autour d'un objet pour indiquer son importance lors des tutoriels. Des prefabs ont des animations contenue au sein de l'objet. CursedSwitch possède l’animation Ring qui indique par son cercle de couleur sombre tournoyant de manière trouble que cet interrupteur ne peut pas être pressé. AdminGate contient l'animation ElectEffect, des arcs électriques parcourent la porte montrant qu'elle ne peut être déplacée. LampWin dispose de l'animation Light, une texture de rayon de lumière est émise par la lampe pour montrer qu'elle est allumée.
 
 
 ### Rajouter un niveau:
