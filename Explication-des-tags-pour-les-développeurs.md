@@ -1,4 +1,4 @@
-### Précision sur les tag:
+### Précision sur les tags:
 * Parameters: pour les objets se comportant comme le préfab parameters.
 * Speaker: comme le précédent mais avec speaker.
 * Anchor: permet de trouver les ancres crées par GridHolder. Peut sans doute être supprimée le code en remplaçant la recherche à ce tag en regardant dans la liste des ancres de LevelGrid.
