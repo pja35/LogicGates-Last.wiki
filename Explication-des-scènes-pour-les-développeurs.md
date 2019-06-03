@@ -1,6 +1,7 @@
 ### Les scènes du projet:
 #### Options:
 On peut dans cet écran changer le volume du jeu, activer les tutoriels et les vibrations. Il est possible également de changer la couleur des portes et la taille du Bac à sable.
+
 #### Unlocker:
 Unlocker vous permet de verrouiller ou déverrouiller des niveaux à volonté. Il ne devra pas être accessible à l'utilisateur dans la version finale.
 
@@ -12,3 +13,6 @@ On peut régler les nombre de lignes et de colonnes ainsi que le décalage du me
 
 #### Crédits:
 Affiche le nom des personnes ayant participé à la réalisation de ce projet agrémenté d'un tourbillon de billets.
+
+#### NiveauX:
+Le niveau X les 8 premiers niveaux consistent à placer et à allumer la lampe et font office de tutoriels pour les différents comportements des portes. Ensuite les niveaux 8 à 14 demandent juste à interagir avec les interrupteurs pour réussir le niveau. A partir du niveau 15 on introduit les portes quizz qui demandent de trouver la bonne porte à placer dans l'emplacement pour valider le niveau.
