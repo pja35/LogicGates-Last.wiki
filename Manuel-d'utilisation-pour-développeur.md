@@ -13,23 +13,7 @@ On peut régler les nombre de lignes et de colonnes ainsi que le décalage du me
 #### Crédits:
 Affiche le nom des personnes ayant participé à la réalisation de ce projet agrémenté d'un tourbillon de billets.
 
-### Précision sur les dossiers
 
-* Materials: Dossier où sont rangés tous les materiaux utilisables par les objets
-* OurScripts: Dossier où sont rangés tout les script C#
-  * Anchors: Dossier où sont rangés les scripts liés aux ancres 
-  * Buttons: Dossier où sont rangés les scripts contenant les méthodes appelées lors de l'interaction avec les boutons
-  * Destroyer: Dossier où sont rangés les script de destruction d'objet et de non destruction pour les paramètres et le speaker
-  * Dragging: Dossier où sont rangés les script permettant le Drag&Drop
-  * Grid: Contient les scripts liés à la génération et configuration de la grille
-  * Parameters: Contient les scripts contenant tous les paramètres allant être sauvegardé à la fermeture du jeu
-  * Porte: Contient tous les scripts de génération et d'utilisation d'une porte logique ainsi que leurs comportements
-  * Toolbox: Contient tous les scripts ayant un rapport avec la toolbox
-  * Util: Contient les scripts uilitaire contenant des méthode statique
-* Prefab: La où sont placé tout les préfabs qui ne seront pas à charger lors de l'execution du jeu
-* Resources: emplacement de tout les fichiers chargés pendant l’exécution du jeu comme un son ou un préfab
-* Scenes: Emplacement de tout les niveaux disponibles ainsi que le mode Bac à Sable et les fenêtres des menus
-* Textures: Toutes les textures utilisées en jeu
 
 ### Précision sur les interfaces:
 * DevObjInit utilisé pour instancier les objets ayant le tag DevPlaced qui sont les objets utilisés pour créer les niveaux.
