@@ -1,5 +1,5 @@
 ### Précision sur les dossiers
-![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/assets.png)
+![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/asset.png)
 * Materials: Dossier où sont rangés tous les materiaux utilisables par les objets
 * OurScripts: Dossier où sont rangés tout les script C#
   * Anchors: Dossier où sont rangés les scripts liés aux ancres 
