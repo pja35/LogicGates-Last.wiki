@@ -29,5 +29,5 @@ Code couleur:
 
 
 Notes: 
-* Les connections initiales ne seront pas déconnectables par les joueurs.
-* Tous les objets ayant le comportement d'un Switch, lampe ou porte initiales doivent avoir le tag DevPlaced et implémenter l'interface DevObjInit.
+* Les connections initiales et les portes ne seront pas déconnectables et déplaçables par les joueurs dans les niveaux du mode aventure.
+* Tous les objets ayant le comportement d'un Switch, lampe ou d'une porte initiale doivent avoir le tag DevPlaced et implémenter l'interface DevObjInit.
