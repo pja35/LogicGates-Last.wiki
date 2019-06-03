@@ -10,7 +10,7 @@
   * Parameters: Contient les scripts contenant tous les paramètres allant être sauvegardé à la fermeture du jeu
   * Porte: Contient tous les scripts de génération et d'utilisation d'une porte logique ainsi que leurs comportements
   * Toolbox: Contient tous les scripts ayant un rapport avec la toolbox
-  * Util: Contient les scripts uilitaire contenant des méthode statique
+  * Util: Contient les scripts utilitaire contenant des méthode statique
 * Prefabs: La où sont placé tout les préfabs qui ne seront pas à charger lors de l'execution du jeu
 * Resources: Emplacement de tout les fichiers chargés pendant l’exécution du jeu comme un son, un préfab et la police de texte
 * Scenes: Emplacement de tout les niveaux disponibles ainsi que le mode Bac à Sable et les fenêtres des menus
