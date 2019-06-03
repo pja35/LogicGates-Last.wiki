@@ -1,4 +1,4 @@
-### Écrans de jeu
+### Écran de jeu
 
 ![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/niveau3.png)
 
