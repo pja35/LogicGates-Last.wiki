@@ -15,4 +15,4 @@ On peut régler les nombre de lignes et de colonnes ainsi que le décalage du me
 Affiche le nom des personnes ayant participé à la réalisation de ce projet agrémenté d'un tourbillon de billets.
 
 #### NiveauX:
-Le niveau X les 8 premiers niveaux consistent à placer et à allumer la lampe et font office de tutoriels pour les différents comportements des portes. Ensuite les niveaux 8 à 14 demandent juste à interagir avec les interrupteurs pour réussir le niveau. A partir du niveau 15 on introduit les portes quizz qui demandent de trouver la bonne porte à placer dans l'emplacement pour valider le niveau.
+Affiche le niveau X. Les 8 premiers niveaux consistent à placer et à allumer la lampe et font office de tutoriels pour les différents comportements des portes. Ensuite les niveaux 8 à 14 demandent juste à interagir avec les interrupteurs pour réussir le niveau. A partir du niveau 15 on introduit les portes quizz qui demandent de trouver la bonne porte à placer dans l'emplacement pour valider le niveau.
