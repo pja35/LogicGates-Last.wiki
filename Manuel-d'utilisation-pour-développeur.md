@@ -13,24 +13,6 @@ On peut régler les nombre de lignes et de colonnes ainsi que le décalage du me
 #### Crédits:
 Affiche le nom des personnes ayant participé à la réalisation de ce projet agrémenté d'un tourbillon de billets.
 
-
-
-### Précision sur les interfaces:
-* DevObjInit utilisé pour instancier les objets ayant le tag DevPlaced qui sont les objets utilisés pour créer les niveaux.
-* Notifiable permet d'actualiser la valeur des fils, portes et I/O à chaque changement et non pas à chaque update ce qui est beaucoup trop consommateur.
-* Anchor permet de décrire l'état d'une ancre de la grille afin de mieux gérer les collisions.
-* Fixable permet de gérer les objets fixable sur la grille par l'utilisateur comme les portes.
-* IInOut permet de factoriser le code concernant le changement d'état dans le circuit.
-
-### Précision sur les tag:
-* Parameters: pour les objets se comportant comme le préfab parameters.
-* Speaker: comme le précédent mais avec speaker.
-* Anchor: permet de trouver les ancres crées par GridHolder. Peut sans doute être supprimée le code en remplaçant la recherche à ce tag en regardant dans la liste des ancres de LevelGrid.
-* Input/Output: pour localiser les I/O du jeu lors du traçage de câble et de la connection. Ce tag est automatiquement assigné aux I/O lors de leur création.
-* Lamp/Switch maintenant inutile.
-* DevPlaced: pour repérer les objets placées par les utilisateur. Si vous assignez ce tag à un objet vous devez le faire implémenter DevObjInit.
-* Pop-up: pour repérer les pop-up d'information.
-
 ### Les préfabs:
 Les préfabs à utiliser dans l'éditeur sont dans le dossier Prefabs. Ceux disponibles dans le dossier ressources ne doivent pas être déplacés car ils sont chargés en jeu via une fonction prenant leur emplacement. 
 
