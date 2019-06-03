@@ -1,4 +1,5 @@
 ### Les scènes du projet:
+![](https://github.com/jC2862/LogicGate3/blob/master/Screenshot/scenes.png)
 #### Options:
 On peut dans cet écran changer le volume du jeu, activer les tutoriels et les vibrations. Il est possible également de changer la couleur des portes et la taille du Bac à sable.
 
