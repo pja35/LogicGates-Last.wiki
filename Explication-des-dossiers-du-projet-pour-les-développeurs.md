@@ -12,6 +12,6 @@
   * Toolbox: Contient tous les scripts ayant un rapport avec la toolbox
   * Util: Contient les scripts uilitaire contenant des méthode statique
 * Prefabs: La où sont placé tout les préfabs qui ne seront pas à charger lors de l'execution du jeu
-* Resources: Emplacement de tout les fichiers chargés pendant l’exécution du jeu comme un son ou un préfab
+* Resources: Emplacement de tout les fichiers chargés pendant l’exécution du jeu comme un son, un préfab et la police de texte
 * Scenes: Emplacement de tout les niveaux disponibles ainsi que le mode Bac à Sable et les fenêtres des menus
 * Textures: Toutes les textures utilisées en jeu
