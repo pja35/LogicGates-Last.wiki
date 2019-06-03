@@ -71,7 +71,7 @@ Notes:
 * Notifiable permet d'actualiser la valeur des fils, portes et I/O à chaque changement et non pas à chaque update ce qui est beaucoup trop consommateur.
 * Anchor permet de décrire l'état d'une ancre de la grille afin de mieux gérer les collisions.
 * Fixable permet de gérer les objets fixable sur la grille par l'utilisateur comme les portes.
-* IInOut permet de factoriser le code lorem ipsum.
+* IInOut permet de factoriser le code concernant le changement d'état dans le circuit.
 
 ### Précision sur les tag:
 * Parameters: pour les objets se comportant comme le préfab parameters.
