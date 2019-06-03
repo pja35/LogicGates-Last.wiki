@@ -11,7 +11,7 @@
   * Porte: Contient tous les scripts de génération et d'utilisation d'une porte logique ainsi que leurs comportements
   * Toolbox: Contient tous les scripts ayant un rapport avec la toolbox
   * Util: Contient les scripts uilitaire contenant des méthode statique
-* Prefab: La où sont placé tout les préfabs qui ne seront pas à charger lors de l'execution du jeu
+* Prefabs: La où sont placé tout les préfabs qui ne seront pas à charger lors de l'execution du jeu
 * Resources: emplacement de tout les fichiers chargés pendant l’exécution du jeu comme un son ou un préfab
 * Scenes: Emplacement de tout les niveaux disponibles ainsi que le mode Bac à Sable et les fenêtres des menus
 * Textures: Toutes les textures utilisées en jeu
